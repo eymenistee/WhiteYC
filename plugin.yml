@@ -1,0 +1,12 @@
+name: WhiteYC
+version: 1.0
+main: com.whitemc.yc.YC
+api-version: '1.20'
+commands:
+  yc:
+    description: Yetkili sohbeti ve izleme komutu
+    usage: /yc [spectate <oyuncu|leave|çık>]
+permissions:
+  whitemc.yc:
+    description: /yc komutunu kullanma yetkisi
+    default: op
